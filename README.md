@@ -1,1 +1,5 @@
-# kafka-java-example
+# [Kafka](#) in Java
+
+## license
+
+[MIT](./LICENSE)
