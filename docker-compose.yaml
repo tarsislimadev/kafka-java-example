@@ -5,3 +5,5 @@ services:
       - 'kafka'
   kafka:
     build: './src/kafka'
+    ports:
+      - '9092:9092'
