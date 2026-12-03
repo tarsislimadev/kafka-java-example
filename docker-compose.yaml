@@ -1,0 +1,7 @@
+services:
+  java:
+    build: './src/java'
+    depends_on:
+      - 'kafka'
+  kafka:
+    build: './src/kafka'
